@@ -65,3 +65,9 @@ Especialización en Ciencia de Datos y Analítica
 Universidad Nacional Abierta y a Distancia (UNAD)
 
 Año: 2026
+
+### Dashboard publicado
+
+Puedes consultar la aplicación interactiva en el siguiente enlace:
+
+https://dashboard-esperanza-vida-axxdvygxlfdascf2op38jt.streamlit.app/
